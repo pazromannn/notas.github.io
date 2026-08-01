@@ -1,0 +1,442 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+header{
+    background-image: url(/imagenes/fondonotas.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+.header__overlay{
+    background-color: #0009;
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    z-index: 1;
+}
+
+.header--container{
+margin: auto;
+text-align: center;
+z-index: 10;
+}
+
+h1 {
+    margin: 0;
+    font-family: cursive;
+    font-size: 50px;
+}
+
+.header__links{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.header--container a{
+    text-decoration: none;
+    color: #333;
+    position: relative;
+    top: 50px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    transition-property: color, background-color, box-shadow;
+    transition-duration: 0.4s;
+}
+
+.header--container a:hover{
+    background-color: #222;
+    color: #aaa;
+    outline: 2px solid #000;
+    box-shadow: 0 0 10px #000;
+}
+
+.header--container p {
+    position: relative;
+    top: 230px;
+    font-weight: bold;
+    color: #666;
+}
+
+main{
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(#ddd 1px, transparent 1px),linear-gradient(90deg, #ddd 1px, transparent 1px);
+background-size: 20px 20px;
+background-color: #fefefe;
+}
+
+main h2{
+    text-align: center;
+    margin: 0;
+    padding: 20px 0;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+.form-container{
+    margin-top: 50px;
+    min-width: 200px;
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.form, .form2, .form3{ 
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #000;
+    width: 300px;
+    box-sizing: border-box;
+    margin-left: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 8px #777777;
+}
+
+.form{
+    border-bottom-right-radius: 0;
+}
+
+.form2{
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.form3{
+    border-bottom-left-radius: 0;
+    background-color: #333;
+}
+
+.input--title3, .input--text3, .input--submit3 {
+    background: transparent;
+}
+
+.input--title3{
+    border: none;
+    outline: none;
+}
+
+.form__input, .input__submit2{
+    border: none;
+}
+.form__input:focus{
+    outline: none;
+}
+
+.input--title, .input--title2, .input--title3{
+    padding: 10px;
+    text-align: start;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.input--title{
+    border-bottom: 1px solid #ccc;
+}
+
+.input--title2{
+    background-color: #aaa;
+    border: none;
+}
+.input--title2::placeholder{
+    color: #444;
+}
+
+.input--text, .input--text3{
+    resize: none;
+    min-height: 200px;
+    font-family: sans-serif;
+}
+
+.submit-container{
+    display: flex;
+    justify-content: space-evenly;
+    height: 100%;
+    background-color: #fff;
+}
+
+.input__submit2{
+    color: transparent;
+    transition-property: color;
+    transition-duration: 0.3s;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50px;
+    width: 60px;
+}
+
+.input__submit2:hover{
+    color: #000;
+}
+
+.submit2--agregar{
+    background-color: #0f0 ;
+}
+
+.submit2--eliminar{
+    background-color: #f00;
+}
+
+.submit2--editar{
+    background-color: #ff0;
+}
+
+.input--submit3, .input--text3, .input--title3{
+    color: #fff;
+}
+
+.input--submit3{
+    width: 60px;
+    background-color: #0f0;
+    font-weight: bold;
+    margin: auto;
+    text-align: center;
+    color: transparent;
+    border-radius: 50px;
+    transition-property: color;
+    transition-duration: 0.3s;
+}
+
+.input--submit3:hover{
+    color: #000;
+}
+
+
+
+aside{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    background-image: linear-gradient(#ddd 1px, transparent 1px),linear-gradient(90deg, #ddd 1px, transparent 1px);
+background-size: 20px 20px;
+background-color: #fefefe;
+}
+
+.box-leer{
+    width: 85%;
+    order: 1;
+}
+
+.box-filtrar{
+    width: 15%;
+    background-color: #aaa;
+    display: flex;
+    flex-direction: column;
+}
+
+.box-filtrar h2{
+    text-align: center;
+    margin: 0;
+    margin-top: 68px;
+    font-size: 20px;
+    height: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.filtrar{
+    width: 100%;
+    height: 30%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition-property: opacity, font-size, font-weight;
+    transition-duration: 0.3s;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.box-filtrar:hover .filtrar{
+    opacity: 0.7;
+}
+
+.box-filtrar .filtrar:hover{
+    opacity: 1;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.filtrar--importante{
+    background-color: #fa0;
+}
+
+.filtrar--personal{
+    background-color: #06a;
+}
+
+.filtrar--urgente{
+    background-color: #a00;
+}
+
+.filtrar--estudio{
+    background-color: #0a0;
+}
+
+aside h2{
+    text-align: center;
+    margin: 0;
+    background-color: #aaa;
+    padding: 20px 0;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+.leidas-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+
+
+.nota{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #000;
+    width: 300px;
+    box-sizing: border-box;
+    margin-left: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 0 8px #777777;
+}
+
+.nota--1{
+    border-bottom-right-radius: 0;
+}
+
+.nota__title {
+    height: 40px;
+}
+
+.nota--1 .nota__title{
+    border-bottom: 1px solid #ccc;
+}
+
+.nota__title h3{
+    margin: 0;
+    margin-top: 10px;
+    margin-left: 5px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.nota p{
+    min-height: 200px;
+    max-height: 200px;
+    margin: 0;
+    padding: 6px 3px;
+    font-size: 14px;
+    overflow: auto;
+}
+
+.nota__submit{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.nota__submit input{
+    background-color: #f00;
+    border: none;
+    border-radius: 50px;
+    color: transparent;
+    margin: auto;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    transition-property: color, background-color;
+    transition-duration: 0.3s;
+    width: 60px;
+}
+
+.nota__submit input:hover{
+    color: #fff;
+    background-color: #a00;
+}
+
+.nota--2{
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.nota--2 .nota__title{
+    background-color: #aaa;
+}
+
+.nota__submit .input--editar{
+    background-color: #ff0;
+}
+
+.nota__submit .input--editar:hover{
+    background-color: #aa0;
+}
+
+.nota--3{
+    border-bottom-left-radius: 0;
+    background-color: #333;
+    color: #fff;
+}
+
+.nota--3 .nota__text {
+    background-color: #555;
+    color: #aaa;
+}
+
+.nota--estudio{
+    border-left: 4px solid #0a0;
+}
+
+.nota--importante{
+    border-left: 4px solid #fa0;
+}
+
+
+
+footer{
+    background-color: #3e3e3e;
+    margin: 0;
+    padding: 15px 10px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+footer div{
+    display: flex;
+    align-items: center;
+}
+
+.footer__contact{
+    flex-direction: column;
+}
+
+footer div p{
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.5;
+}
+
+footer a{
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    opacity: 0.3;
+}
+
+footer a:hover{
+    opacity: 0.9;
+}
+

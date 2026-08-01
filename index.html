@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Notas</title>
+</head>
+<body>
+    <header>
+        <div class="header__overlay"></div>
+        <div class="header--container">
+            <h1>Tus notas</h1>
+            <div class="header__links">
+                <a href="#crear">Crear</a>
+                <a href="#ver">Ver</a>
+            </div>
+            <p>Baja para ver mas informacion</p>
+        </div>
+    </header>
+    <main>
+        <article>
+            <h2 id="crear">Crea tu nota!</h2>
+            <div class="form-container">
+            <form action="" class="form">
+                <input type="text" class="form__input input--title" placeholder="Inserte titulo">
+                <textarea name="" id="" class="form__input input--text" placeholder="Escriba su nota..."></textarea>
+                <input type="submit" class="form__input input--submit" value="Agregar nota">
+            </form>
+            <form action="" class="form2">
+                <input type="text" class="form__input input--title2" placeholder="Inserte titulo">
+                <textarea name="" id="" class="form__input input--text" placeholder="Escriba su nota..."></textarea>
+                <div class="submit-container">
+                    <input type="submit" class=" input__submit2 submit2--agregar" value="Agregar">
+                    <input type="submit" class=" input__submit2 submit2--eliminar" value="Eliminar">
+                    <input type="submit" class=" input__submit2 submit2--editar" value="Editar">
+                </div>
+            </form>
+            <form action="" class="form3">
+                <input type="text" class="form__input input--title3" placeholder="Inserte titulo">
+                <textarea name="" id="" class="form__input input--text3" placeholder="Escriba su nota..."></textarea>
+                <input type="submit" class="form__input input--submit3" value="Agregar">
+            </form>
+            </div>
+        </article>
+    </main>
+    <aside>
+        <div class="box-filtrar">
+            <h2>Filtrar por:</h2>
+            <div class="filtrar filtrar--importante">
+                <p>Importante</p>
+            </div>
+            <div class="filtrar filtrar--personal">
+                <p>Personal</p>
+            </div>
+            <div class="filtrar filtrar--urgente">
+                <p>Urgente</p>
+            </div>
+            <div class="filtrar filtrar--estudio">
+                Estudio
+            </div>
+        </div>
+        <div class="box-leer">
+            <h2 id="ver">Notas creadas</h2>
+            <div class="leidas-container">
+            <div class="nota nota--1 nota--estudio">
+                <div class="nota__title">
+                    <h3>Recordatorio de pruebas</h3>
+                </div>
+                <div class="nota__text">
+                    <p>
+                    Prueba de matematicas <br>
+                    Prueba de lengua <br>
+                    Prueba de fisica
+                    </p>
+                </div>
+                <div class="nota__submit">
+                    <input type="submit" value="Eliminar">
+                </div>
+            </div>
+            <div class="nota nota--2 nota--importante" >
+                <div class="nota__title">
+                    <h3>Comprar</h3>
+                </div>
+                <div class="nota__text">
+                    <p>
+                    1 kilo de pan <br>
+                    1 kilo de milanesa <br>
+                    2 gaseosas <br>
+                    Queso rayado
+                    </p>
+                </div>
+                <div class="nota__submit">
+                    <input type="submit" value="Eliminar">
+                    <input type="submit" value="Editar" class="input--editar">
+                </div>
+            </div>
+            <div class="nota nota--3 nota--estudio">
+                <div class="nota__title">
+                    <h3>Anotaciones de Html y Css</h3>
+                </div>
+                <div class="nota__text">
+                    <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim aliquid ea modi, mollitia reiciendis hic amet. Asperiores animi quibusdam praesentium ab quos eius cumque, velit recusandae modi in, mollitia quae?Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus minima omnis odit placeat aliquid repellat, iure nemo, quidem deleniti nesciunt assumenda quod recusandae maxime voluptates. Voluptatum mollitia quod amet dolorem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laborum sunt ut dolorum eligendi excepturi, maxime nihil voluptate expedita, voluptatem libero deleniti ullam repellendus animi dignissimos aliquid possimus, vel rerum!Lorem
+                    </p>
+                </div>
+                <div class="nota__submit">
+                    <input type="submit" value="Eliminar">
+                </div>
+            </div>
+        </div>
+        </div>
+    </aside>
+    <footer>
+        <div>
+            <p>Hecho con 🧠 y 💻 por Paz Román - 2025 </p>
+        </div>
+        <div>
+            <p>"Anotar una idea es el primer paso para hacerla real"</p>
+        </div>
+        <div class="footer__contact">
+            <p>Contactame</p>
+            <a href="https://instagram.com/pazromannn" target="_blank">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>
